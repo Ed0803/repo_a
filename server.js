@@ -12,7 +12,7 @@ const server = http.createServer((req, res) => {
         return res.end("OK");
     }
 
-    res.end("Hello from Version 1");
+    res.end("Hello from Version 2");
 });
 
 server.listen(PORT, "0.0.0.0", () => {
